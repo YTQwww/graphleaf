@@ -103,12 +103,9 @@
 3. 顶部切换「流程图 / 思维导图」，左侧拖入图形，或按 `Tab` 添加主题。
 4. `Ctrl + S`（macOS `⌘ + S`）保存项目为 `.graphleaf.json`，下次用「文件 → 打开」继续编辑。
 
-### 部署到 GitHub Pages（在线试用）
+###  GitHub Pages（在线试用）
 
-1. 仓库 **Settings → Pages**
-2. **Build and deployment → Source** 选 `Deploy from a branch`
-3. **Branch** 选 `main`，目录选 `/ (root)`，保存
-4. 等一到两分钟，访问 `https://YTQwww.github.io/graphleaf/GraphLeaf_V1.0.html`
+访问 `https://YTQwww.github.io/graphleaf/GraphLeaf_V1.0.html`
 
 ## 快捷键
 
