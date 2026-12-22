@@ -4,9 +4,6 @@
 
 > One file. No install. No network. A mind map & flowchart editor that runs entirely in your browser.
 
-![思维导图模式](mind-check.png)
-
-![流程图模式](flow-check.png)
 
 ## 目录
 
