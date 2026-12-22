@@ -192,6 +192,4 @@ node check.cjs
 - 自动修复缺失字段、非法颜色、重复 id、多根节点、父子成环等问题。
 - 保留原有全部功能：流程图 / 思维导图编辑、多画布、导出 PNG / SVG / PDF / Markdown / XMind / draw.io。
 
-## 许可
 
-MIT License —— 如需正式发布，请自行添加 `LICENSE` 文件。
